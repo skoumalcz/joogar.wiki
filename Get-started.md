@@ -32,3 +32,16 @@ Simply add in your Application onCreate method following lines:
 
 #### iOS
     TODO
+
+# Use joogar
+Your database schema as well as joogar it self is ready to use! Following examples shows how to add new note and eventually find it. 
+
+#### Android
+    Note note = new Note();
+    note.text = "Joogar is best ORM!";
+    long noteId = note.save();
+
+    Note note = JoogarRecord.findById(Note.class, noteId);
+
+#### iOS
+    TODO
