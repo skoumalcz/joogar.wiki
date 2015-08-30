@@ -1,0 +1,5 @@
+We at SKOUMAL studio always enjoy exploring new technologies and making great stuff. This is why we start playing with [j2objc](https://github.com/google/j2objc), powerful for reusing Java code on iOS platform. We really liked the idea to write the app core once and then compile it for both Android and iOS. 
+
+As any other pre-mature technology j2objc was missing wider support in third-part libraries. On of mostly requested was some unified access to database which would work for both platforms and eventually for GWT. This is where we start digging and find great library [Sugar ORM](https://github.com/satyan/sugar/) originaly written by Satya Narayan. It was great start for our newly born joogar library, actually we made more modifications than just port it to j2objc.
+
+Hope you enjoy it as well as we do!
