@@ -14,3 +14,7 @@ With joogar you do not need to write any database creation script anymore. Just 
         private long id;
         private String text;
     }
+
+#### iOS
+
+    TODO
