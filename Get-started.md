@@ -40,8 +40,7 @@ Your database schema as well as joogar it self is ready to use! Following exampl
     Note note = new Note();
     note.text = "Joogar is best ORM!";
     long noteId = note.save();
-
-
+ 
     Note note = JoogarRecord.findById(Note.class, noteId);
 
 #### iOS
