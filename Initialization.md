@@ -52,4 +52,4 @@ You may need to be more concrete and define exact path to your database file:
 Now you are connected to your desired database file.
 
 # Domain classes
-This is the way to define what data are in which database and to allow joogar create or upgrade database schema.
+This is the way to define what data are in which database and to allow joogar [[create or upgrade database schema|Creating-schema-&-migration]].
