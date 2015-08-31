@@ -1,0 +1,1 @@
+TODO - describe how schema is created from domain classes and how to migrate to newer schema automatically or manually
