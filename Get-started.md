@@ -9,7 +9,9 @@ Download the latest JAR:
 
 or via Gradle:
 
-    compile 'net.skoumal.joogar:joogar:0.1.0'
+```groovy
+compile 'net.skoumal.joogar:joogar:0.1.0'
+```
 
 #### iOS
 TODO ios install
