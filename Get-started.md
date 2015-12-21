@@ -20,10 +20,13 @@ TODO ios install
 With joogar you do not need to write any database creation script anymore. Just define your models and joogar will create database schema for you. For example:
 
 #### Android
-    public class Note extends JoogarRecord {
-        private long id;
-        private String text;
-    }
+
+```java
+public class Note extends JoogarRecord {
+    private long id;
+    private String text;
+}
+```
 
 #### iOS
     TODO
@@ -34,12 +37,14 @@ We need to init joogar when your application starts.
 #### Android
 Simply add in your Application onCreate method following lines:
 
-    JoogarDatabaseBuilder builder = new JoogarDatabaseBuilder()
-        .setVersion(1)
-        .setDomainClasses(Note.class);
+```java
+JoogarDatabaseBuilder builder = new JoogarDatabaseBuilder()
+    .setVersion(1)
+    .setDomainClasses(Note.class);
 
-    Joogar.initForAndroid(this)
-        .addDB(builder);
+Joogar.initForAndroid(this)
+    .addDB(builder);
+```
 
 #### iOS
     TODO
@@ -50,13 +55,17 @@ Your database schema as well as joogar it self is ready to use! Following exampl
 #### Android
 Save:
 
-    Note note = new Note();
-    note.text = "Joogar is best ORM!";
-    long noteId = note.save();
+```java
+Note note = new Note();
+note.text = "Joogar is best ORM!";
+long noteId = note.save();
+```
 
 Find:
 
-    Note note = JoogarRecord.findById(Note.class, noteId);
+```java
+Note note = JoogarRecord.findById(Note.class, noteId);
+```
 
 #### iOS
     TODO
