@@ -69,3 +69,9 @@ Note note = JoogarRecord.findById(Note.class, noteId);
 
 #### iOS
     TODO
+
+# Debug logs
+
+To show more verbose logging call:
+
+    Joogar.setDebug(true);
