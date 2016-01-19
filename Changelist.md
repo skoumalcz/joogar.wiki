@@ -1,4 +1,14 @@
-# v0.1.1
+# v0.1.3 alpha
+
+_Released: 2016-01-10_
+
+# v0.1.2 alpha
+
+_Released: 2016-01-17_
+
+Better API for JoogarCursor. Use `JoogarCursor.size()` for row count, `JoogarCursor.current()` for current row. Published `JoogarCursor.hashNext()` method. 
+
+# v0.1.1 alpha
 
 _Released: 2016-01-10_
 
