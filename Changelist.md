@@ -1,6 +1,8 @@
 # v0.1.3 alpha
 
-_Released: 2016-01-10_
+_Released: 2016-01-19_
+
+More descriptive exception for uninitialized entity manipulation. 
 
 # v0.1.2 alpha
 
