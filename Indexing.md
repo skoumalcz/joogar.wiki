@@ -1,6 +1,6 @@
 Database without indexes is only heap of data and database engine have to go through all data in the table to find what you are asking for. Properly defined indexes drastically improve reading performance. 
 
-Because there is SQLite database under the hood please refer to [article about indexes (for beginners)](https://www.sqlite.org/queryplanner.html) or [article about SQLite optimizer (advanced)](https://www.sqlite.org/optoverview.html) for more information how indexes works in SQLite. 
+Because there is SQLite database under the hood please refer to [article about indexes (for beginners)](https://www.sqlite.org/queryplanner.html) or [article about SQLite optimizer (advanced)](https://www.sqlite.org/optoverview.html) for more information how indexes work in SQLite. 
 
 Rest of the article describes how to define indexes in joogar. 
 
