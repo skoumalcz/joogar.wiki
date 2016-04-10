@@ -1,6 +1,6 @@
 This is brief introduction how to start using joogar as your ORM library. 
 
-# Instalation
+## Instalation
 
 #### Android
 Download the latest JAR:
@@ -16,7 +16,7 @@ compile 'net.skoumal.joogar:joogar:0.1.0'
 #### iOS
 TODO ios install
 
-# Create first model
+## Create first model
 With joogar you do not need to write any database creation script anymore. Just define your models and joogar will create database schema for you. For example:
 
 #### Android
@@ -31,7 +31,7 @@ public class Note extends JoogarRecord {
 #### iOS
     TODO
 
-# Init joogar
+## Init joogar
 We need to init joogar when your application starts. 
 
 #### Android
@@ -49,7 +49,7 @@ Joogar.initForAndroid(this)
 #### iOS
     TODO
 
-# Use joogar
+## Use joogar
 Your database schema as well as joogar it self is ready to use! Following examples shows how to add new note and eventually find it. 
 
 #### Android
@@ -70,7 +70,7 @@ Note note = JoogarRecord.findById(Note.class, noteId);
 #### iOS
     TODO
 
-# Debug logs
+## Debug logs
 
 To show more verbose logging call:
 
