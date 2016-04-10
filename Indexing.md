@@ -22,8 +22,45 @@ public class Note extends JoogarRecord {
 #### iOS
     TODO
 
-## Class level indexes
+## Class-level indexes
 
-Indexes on class level are useful in this cases:
+Indexes on class-level are useful if you want to define:
 
-* You want to define compound index.
+* multi-column index (not possible with field indexes)
+* multiple indexes
+
+You could combine field-level index with class-level indexes. Please notice that columns are stated as class-field names, not real column names. Order of columns in multi-column index [is important](https://www.sqlite.org/queryplanner.html). 
+
+#### Android
+
+```java
+@TableIndex(columns = {"text", "creationDate"})
+public class Note extends JoogarRecord {
+    private long creationDate;
+
+    @Index
+    private String text;
+}
+```
+
+#### iOS
+    TODO
+
+You can also define multiple `@TableIndex` annotations for one class.
+
+#### Android
+
+```java
+@TableIndexes (indexes = {
+    @TableIndex (columns = {"creationDate", "text"}),
+    @TableIndex (columns = {"text"})
+})
+public class Note extends JoogarRecord {
+    private long creationDate;
+    private String text;
+}
+```
+
+#### iOS
+    TODO
+
