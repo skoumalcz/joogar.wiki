@@ -6,7 +6,7 @@ Rest of the article describes how to define indexes in joogar.
 
 ## Field level indexes
 
-You could define indexes for particular fields. This is useful for simple queries with only one condition or ordering by one column. Add index on field is as simple as adding @Index annotation to the field. 
+You could define indexes for particular fields. This is useful for simple queries with only one condition or ordering by one column. Defining index on field is as simple as adding `@Index` annotation to the field. 
 
 #### Android
 
@@ -63,4 +63,3 @@ public class Note extends JoogarRecord {
 
 #### iOS
     TODO
-
