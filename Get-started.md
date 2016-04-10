@@ -23,13 +23,15 @@ With joogar you do not need to write any database creation script anymore. Just 
 
 ```java
 public class Note extends JoogarRecord {
-    private long id;
+    private long timestamp;
     private String text;
 }
 ```
 
 #### iOS
     TODO
+
+Please notice that record id is already defined in JoogarRecord. 
 
 ## Init joogar
 We need to init joogar when your application starts. 
