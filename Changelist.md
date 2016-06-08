@@ -1,3 +1,9 @@
+# v0.1.6 alpha
+
+_Released: 2016-06-08_
+
+Support for WAL mode and making it default for API >=16. Thanks to WAL you can read from database in parallel with currently running transaction. When WAL mode is enabled all transactions are in IMMEDIATE mode.
+
 # v0.1.3 alpha
 
 _Released: 2016-01-19_
