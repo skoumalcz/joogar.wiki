@@ -1,3 +1,15 @@
+# v0.1.8 alpha
+
+_Released: 2016-07-29_
+
+Implemented WAL mode for API 11 - 15, so now it is enabled by default for API >= 11. 
+
+# v0.1.7 alpha
+
+_Released: 2016-06-08_
+
+Small select optimization.
+
 # v0.1.6 alpha
 
 _Released: 2016-06-08_
