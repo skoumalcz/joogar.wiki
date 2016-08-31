@@ -1,3 +1,9 @@
+# v0.1.9 alpha
+
+_Released: 2016-08-31_
+
+JoogarCursor does not return true in isClosed() method after close() was called. 
+
 # v0.1.8 alpha
 
 _Released: 2016-07-29_
